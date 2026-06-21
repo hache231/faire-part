@@ -1,0 +1,27 @@
+# ── Fichier de configuration privé ───────────────────────────
+# Contient le mot de passe en clair et les informations sensibles
+CONFIG.md
+
+# ── Fichiers système Windows ──────────────────────────────────
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ── Fichiers système macOS ────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── Éditeurs / IDE ────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-workspace
+*.suo
+*.user
+
+# ── Fichiers temporaires ──────────────────────────────────────
+*.tmp
+*.log
+*.bak
+*.swp
+*~
